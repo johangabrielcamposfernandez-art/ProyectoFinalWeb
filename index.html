@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EcoBarrio - Reciclaje Fácil</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+
+  <header class="header" id="inicio">
+    <div class="container">
+      <h1>EcoBarrio – Reciclaje Fácil</h1>
+      <p>Guía básica para separar residuos y encontrar puntos de acopio cercanos.</p>
+
+      <nav class="nav">
+        <a href="#problema">Problemática</a>
+        <a href="#guia">Guía</a>
+        <a href="#video">Video</a>
+        <a href="#mapa">Mapa</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section id="problema" class="card">
+      <h2>Problemática</h2>
+      <p>
+        En nuestro barrio/colegio se genera mucha basura y la mayoría de personas no separa residuos.
+        Esto ocurre porque falta información simple y no se conoce dónde llevar materiales reciclables.
+        Esta página busca enseñar lo básico y ayudar a ubicar un punto de acopio.
+      </p>
+
+      <div class="badges">
+        <span class="badge">Menos basura</span>
+        <span class="badge">Más limpieza</span>
+        <span class="badge">Mejor ambiente</span>
+      </div>
+    </section>
+
+    <section id="guia" class="card">
+      <h2>Guía rápida de reciclaje</h2>
+      <p>Separar no es difícil. Aquí lo esencial:</p>
+
+      <div class="grid">
+        <article class="mini-card">
+          <img src="img/plastico.jpg" alt="Botellas plásticas" />
+          <h3>Plástico</h3>
+          <ul>
+            <li>Enjuaga y aplasta botellas.</li>
+            <li>Quita tapas si te lo piden.</li>
+            <li>No mezcles con comida.</li>
+          </ul>
+        </article>
+
+        <article class="mini-card">
+          <img src="img/papel.jpg" alt="Papel y cartón" />
+          <h3>Papel y cartón</h3>
+          <ul>
+            <li>Manténlo seco.</li>
+            <li>Dobla cajas.</li>
+            <li>Evita papel grasoso.</li>
+          </ul>
+        </article>
+
+        <article class="mini-card">
+          <img src="img/vidrio.jpg" alt="Frascos de vidrio" />
+          <h3>Vidrio</h3>
+          <ul>
+            <li>Lávalo antes de reciclar.</li>
+            <li>Separa por tipo si es posible.</li>
+            <li>Ten cuidado con roturas.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="video" class="card">
+      <h2>Video educativo</h2>
+      <p>Un video corto para aprender lo básico del reciclaje.</p>
+
+      <div class="video">
+        <iframe
+          src="https://www.youtube.com/embed/6jQ7y_qQYUA"
+          title="Video de reciclaje"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </div>
+
+      <p class="note">
+        Tip: Si el profesor pide video local, pueden usar un .mp4 y reemplazar el iframe por la etiqueta &lt;video&gt;.
+      </p>
+    </section>
+
+    <section id="mapa" class="card">
+      <h2>Punto de acopio en el mapa</h2>
+      <p>Ubica un lugar donde puedas llevar reciclaje (puedes cambiar a tu distrito).</p>
+
+      <div class="map">
+        <iframe
+          src="https://www.google.com/maps?q=punto%20de%20reciclaje%20cercano&output=embed"
+          loading="lazy">
+        </iframe>
+      </div>
+
+      <p class="note">
+        Para cambiar el mapa: en Google Maps busca tu lugar → “Compartir” → “Insertar un mapa” → copia el iframe.
+      </p>
+    </section>
+
+    <section id="contacto" class="card">
+      <h2>Contacto</h2>
+      <p>¿Quieres que agreguemos un punto de acopio o una campaña? Escríbenos:</p>
+
+      <form class="form">
+        <label>Nombre</label>
+        <input type="text" placeholder="Tu nombre" required />
+
+        <label>Correo</label>
+        <input type="email" placeholder="tuemail@gmail.com" required />
+
+        <label>Mensaje</label>
+        <textarea rows="4" placeholder="Ej: En mi zona hay un contenedor en..." required></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 - Proyecto educativo | Arquitectura de Entornos Web 1</p>
+    </div>
+  </footer>
+
+</body>
+</html>
